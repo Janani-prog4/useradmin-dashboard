@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "816853546492",
+    "project_id": "clean-arch-app-91539",
+    "storage_bucket": "clean-arch-app-91539.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816853546492:android:d0d8c9f2453d8c31d5ae79",
+        "android_client_info": {
+          "package_name": "com.example.clean_arch_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEP-ic0n11c_54QiO9Y_jgRpNEN0n84O8"
+        },
+        {
+          "current_key": "AIzaSyCP-mbIXYvJTwBFVrblHO7YPpWO_mKd8F0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816853546492:android:b176ef72bf6daceed5ae79",
+        "android_client_info": {
+          "package_name": "com.example.user_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEP-ic0n11c_54QiO9Y_jgRpNEN0n84O8"
+        },
+        {
+          "current_key": "AIzaSyCP-mbIXYvJTwBFVrblHO7YPpWO_mKd8F0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
